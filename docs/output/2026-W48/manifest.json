@@ -1,0 +1,60 @@
+{
+  "source": "local_pdf",
+  "week": "2026-W48",
+  "source_pdfs": [
+    "/home/runner/work/raceland_newsletter/raceland_newsletter/raceland_Newsletter/20261127.pdf"
+  ],
+  "posts": [
+    {
+      "id": "pdf-20261127",
+      "created": "2026-11-27T00:00:00+01:00",
+      "text": "",
+      "url": "/home/runner/work/raceland_newsletter/raceland_newsletter/raceland_Newsletter/20261127.pdf",
+      "images": [
+        {
+          "downloaded": "001_20261127_page-001.jpg",
+          "source_pdf": "/home/runner/work/raceland_newsletter/raceland_newsletter/raceland_Newsletter/20261127.pdf",
+          "source_page": 1,
+          "width": 1654,
+          "height": 2339,
+          "pixels": 3868706
+        },
+        {
+          "downloaded": "002_20261127_page-002.jpg",
+          "source_pdf": "/home/runner/work/raceland_newsletter/raceland_newsletter/raceland_Newsletter/20261127.pdf",
+          "source_page": 2,
+          "width": 1654,
+          "height": 2339,
+          "pixels": 3868706
+        },
+        {
+          "downloaded": "003_20261127_page-003.jpg",
+          "source_pdf": "/home/runner/work/raceland_newsletter/raceland_newsletter/raceland_Newsletter/20261127.pdf",
+          "source_page": 3,
+          "width": 1654,
+          "height": 2339,
+          "pixels": 3868706
+        },
+        {
+          "downloaded": "004_20261127_page-004.jpg",
+          "source_pdf": "/home/runner/work/raceland_newsletter/raceland_newsletter/raceland_Newsletter/20261127.pdf",
+          "source_page": 4,
+          "width": 1654,
+          "height": 2339,
+          "pixels": 3868706
+        },
+        {
+          "downloaded": "005_20261127_page-005.jpg",
+          "source_pdf": "/home/runner/work/raceland_newsletter/raceland_newsletter/raceland_Newsletter/20261127.pdf",
+          "source_page": 5,
+          "width": 1654,
+          "height": 2339,
+          "pixels": 3868706
+        }
+      ],
+      "image_count": 5,
+      "issue_week": "2026-W48"
+    }
+  ],
+  "graphql_requests": []
+}
