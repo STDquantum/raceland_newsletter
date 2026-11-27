@@ -1,6 +1,6 @@
 # Raceland Newsletter 周报网站
 
-本项目将 Raceland Newsletter 按 ISO 周整理为图片周报，并生成可部署到 GitHub Pages 的静态图库。网站支持按周浏览、连续阅读、双页阅读和 OCR 文字搜索。
+本项目将 [Raceland Newsletter](https://newsletter.raceland.de/gb/#0) 按 ISO 周整理为图片周报，并生成可部署到 GitHub Pages 的静态图库。网站支持按周浏览、连续阅读、双页阅读和 OCR 文字搜索。
 
 ## 本地处理
 
